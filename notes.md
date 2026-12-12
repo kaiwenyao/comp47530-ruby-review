@@ -1,9 +1,10 @@
 ---
 layout: default
-title: COMP47530 Exploring Ruby · 期末速成复习
+title: COMP47530 · Exploring Ruby 期末速成复习
+permalink: /notes/
 ---
 
-> 交互版（练习、周练、计时）：[打开交互复习页](./)
+> [→ 打开交互复习版](../)
 
 # COMP47530 · Exploring Ruby (Mixed Delivery) · 期末速成复习
 
