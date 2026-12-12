@@ -1,0 +1,9 @@
+title: COMP47530 · Exploring Ruby 复习
+description: 期末复习资料
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
