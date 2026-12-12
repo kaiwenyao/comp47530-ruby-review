@@ -3996,6 +3996,7 @@ ActiveRecord maps tables to Ruby classes and rows to objects. A library can quer
 | 类题 | class → attr_reader/accessor → initialize → @字段 → 行为 → end → new → 数组遍历。to_s 交回 String，def self.x 给类调用。 |
 | 查找 | 对象单例 → 本类 → 后混入优先 → 父类链 → method_missing。类调用走单例类链。private 裸调，protected 可在合适内部跨同类对象。 |
 | 文字题 | 符号 → to_s → sub(/a\z/, "ae") → to_sym。首字母 /\A[aeiou]/i。chomp 去记录尾。&lt;=> 看首差。 |
+| chomp 和 strip | `chomp` 只去末尾一个换行（`\n` 或 `\r\n`），空格和制表符都留着：`" hi \n".chomp` → `" hi "`。`strip` 去掉两端所有空白（空格、`\t`、换行）→ `"hi"`。`lstrip` 只去左边，`rstrip` 只去右边，`chop` 无条件删最后一个字符。带 `!` 的版本没改动时返回 `nil`，别写 `s = s.strip!`。读输入用 `gets.chomp`；可能多打空格、要拿来比较时用 `strip`：`"yes \n".chomp == "yes"` 为 false，`strip` 后为 true。 |
 | 算题 | 平均 = sum.to_f / count，先防零。Fibonacci 从 [0,1] 追加 n 次，总长 n+2。递归先写 n == 0。 |
 | 英文短答 | 定义 + 机制 + 例子。OOP 区分抽象、封装、多态、继承、模块化、鸭子类型。Gems 讲 Nokogiri 选节点、ActiveRecord 查对象。 |
 | Rails | 请求 → route → controller → model → view → 响应。多方持外键。migrate 结构，seed 数据。 |
