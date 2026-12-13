@@ -182,7 +182,7 @@ function learn(){
  <div class="actions"><button class="primary" onclick="go(1,st)">合上，练这章 ${n} 题</button>${c.sim.map(i=>`<button onclick="go(2,${i})">去算 · ${D.sims[i][0]}</button>`).join('')}<button onclick="${st<7?'go(0,st+1)':'go(6)'}">${st<7?'下一站 →':'考前速查 →'}</button></div>`
 }
 function jump(j){idx=j;openQ=false;render();window.scrollTo(0,0)}
-function reveal(){let q=group()[idx];openQ=!openQ;if(openQ&&!state.log[q.id])state.log[q.id]='seen';save();render();if(openQ)document.querySelector('#feedback').scrollIntoView({block:'nearest'})}
+function reveal(){let q=group()[idx];openQ=!openQ;if(openQ&&!state.log[q.id])state.log[q.id]='seen';save();render()}
 function judge(v){let q=group()[idx];state.log[q.id]=v;save()
  if(page===4&&v==='ok'){openQ=false;idx=Math.min(idx,Math.max(0,wrong().length-1));scrollTo(0,0)}
  render()}
